@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "scp:block/whitewall2",
+    "side": "scp:block/whitewall2",
+    "top": "scp:block/whitewall2"
+  }
+}

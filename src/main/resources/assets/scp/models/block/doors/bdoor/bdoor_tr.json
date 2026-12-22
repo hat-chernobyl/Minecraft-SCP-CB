@@ -1,0 +1,25 @@
+{
+	"credit": "Made with Blockbench",
+	"texture_size": [64, 64],
+	"textures": {
+		"0": "scp:block/bdoor_tr",
+		"1": "scp:block/metal1_dark",
+		"2": "scp:block/moniter",
+		"particle": "scp:block/bdoor_tr"
+	},
+	"elements": [
+		{
+			"from": [5, 0, 0],
+			"to": [11, 16, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-2, 0, 0]},
+			"faces": {
+				"north": {"uv": [8, 4, 8.75, 5], "texture": "#2"},
+				"east": {"uv": [16, 0, 0, 16], "texture": "#0"},
+				"south": {"uv": [4, 4, 6.75, 8], "texture": "#1"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#0"},
+				"up": {"uv": [9.5, 4, 6.75, 0], "texture": "#1"},
+				"down": {"uv": [9.5, 4, 6.75, 8], "texture": "#0"}
+			}
+		}
+	]
+}

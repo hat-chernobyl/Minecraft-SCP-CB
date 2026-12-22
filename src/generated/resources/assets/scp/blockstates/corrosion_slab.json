@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "scp:block/corrosion_slab"
+    },
+    "type=double": {
+      "model": "scp:block/corrosion"
+    },
+    "type=top": {
+      "model": "scp:block/corrosion_slab_top"
+    }
+  }
+}

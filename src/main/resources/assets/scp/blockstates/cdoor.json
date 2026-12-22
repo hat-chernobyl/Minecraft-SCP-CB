@@ -1,0 +1,43 @@
+{
+  "variants": {
+    "facing=east,half=lower,hinge=right,open=false":  { "model": "scp:block/doors/cdoor_bot", "y":180 },
+    "facing=west,half=lower,hinge=right,open=false":  { "model": "scp:block/doors/cdoor_bot", "y":0 },
+    "facing=north,half=lower,hinge=right,open=false": { "model": "scp:block/doors/cdoor_bot", "y":90},
+    "facing=south,half=lower,hinge=right,open=false": { "model": "scp:block/doors/cdoor_bot", "y":270 },
+
+    "facing=east,half=upper,hinge=right,open=false":  { "model": "scp:block/doors/cdoor_top", "y":180 },
+    "facing=west,half=upper,hinge=right,open=false":  { "model": "scp:block/doors/cdoor_top", "y":0 },
+    "facing=north,half=upper,hinge=right,open=false": { "model": "scp:block/doors/cdoor_top", "y":90},
+    "facing=south,half=upper,hinge=right,open=false": { "model": "scp:block/doors/cdoor_top", "y":270 },
+
+    "facing=east,half=lower,hinge=right,open=true":  { "model": "scp:block/doors/cdoor_botopenr", "y":180 },
+    "facing=west,half=lower,hinge=right,open=true":  { "model": "scp:block/doors/cdoor_botopenr", "y":0 },
+    "facing=north,half=lower,hinge=right,open=true": { "model": "scp:block/doors/cdoor_botopenr", "y":90},
+    "facing=south,half=lower,hinge=right,open=true": { "model": "scp:block/doors/cdoor_botopenr", "y":270 },
+
+    "facing=east,half=upper,hinge=right,open=true":  { "model": "scp:block/doors/cdoor_topopenr", "y":180 },
+    "facing=west,half=upper,hinge=right,open=true":  { "model": "scp:block/doors/cdoor_topopenr", "y":0 },
+    "facing=north,half=upper,hinge=right,open=true": { "model": "scp:block/doors/cdoor_topopenr", "y":90},
+    "facing=south,half=upper,hinge=right,open=true": { "model": "scp:block/doors/cdoor_topopenr", "y":270 },
+
+    "facing=east,half=lower,hinge=left,open=false":  { "model": "scp:block/doors/cdoor_bot", "y":180 },
+    "facing=west,half=lower,hinge=left,open=false":  { "model": "scp:block/doors/cdoor_bot", "y":0 },
+    "facing=north,half=lower,hinge=left,open=false": { "model": "scp:block/doors/cdoor_bot", "y":90},
+    "facing=south,half=lower,hinge=left,open=false": { "model": "scp:block/doors/cdoor_bot", "y":270 },
+
+    "facing=east,half=upper,hinge=left,open=false":  { "model": "scp:block/doors/cdoor_top", "y":180 },
+    "facing=west,half=upper,hinge=left,open=false":  { "model": "scp:block/doors/cdoor_top", "y":0 },
+    "facing=north,half=upper,hinge=left,open=false": { "model": "scp:block/doors/cdoor_top", "y":90},
+    "facing=south,half=upper,hinge=left,open=false": { "model": "scp:block/doors/cdoor_top", "y":270 },
+
+    "facing=east,half=lower,hinge=left,open=true":  { "model": "scp:block/doors/cdoor_botopenl", "y":180 },
+    "facing=west,half=lower,hinge=left,open=true":  { "model": "scp:block/doors/cdoor_botopenl", "y":0 },
+    "facing=north,half=lower,hinge=left,open=true": { "model": "scp:block/doors/cdoor_botopenl", "y":90},
+    "facing=south,half=lower,hinge=left,open=true": { "model": "scp:block/doors/cdoor_botopenl", "y":270 },
+
+    "facing=east,half=upper,hinge=left,open=true":  { "model": "scp:block/doors/cdoor_topopenl", "y":180 },
+    "facing=west,half=upper,hinge=left,open=true":  { "model": "scp:block/doors/cdoor_topopenl", "y":0 },
+    "facing=north,half=upper,hinge=left,open=true": { "model": "scp:block/doors/cdoor_topopenl", "y":90},
+    "facing=south,half=upper,hinge=left,open=true": { "model": "scp:block/doors/cdoor_topopenl", "y":270 }
+  }
+}

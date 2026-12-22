@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "scp:block/whitewall2_slab"
+    },
+    "type=double": {
+      "model": "scp:block/whitewall2"
+    },
+    "type=top": {
+      "model": "scp:block/whitewall2_slab_top"
+    }
+  }
+}

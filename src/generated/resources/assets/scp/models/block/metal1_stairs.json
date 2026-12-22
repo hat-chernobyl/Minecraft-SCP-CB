@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "scp:block/metal1",
+    "side": "scp:block/metal1",
+    "top": "scp:block/metal1"
+  }
+}

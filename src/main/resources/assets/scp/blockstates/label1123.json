@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/labels/label1123", "y":90},
+    "facing=south": { "model": "scp:block/labels/label1123", "y":270},
+    "facing=west":  { "model": "scp:block/labels/label1123", "y":0},
+    "facing=east":  { "model": "scp:block/labels/label1123", "y":180}
+  }
+}

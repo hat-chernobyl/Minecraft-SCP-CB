@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "scp:block/concrete_slab"
+    },
+    "type=double": {
+      "model": "scp:block/concrete"
+    },
+    "type=top": {
+      "model": "scp:block/concrete_slab_top"
+    }
+  }
+}

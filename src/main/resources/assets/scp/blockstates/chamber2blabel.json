@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/props/chamber2blabel", "y":90},
+    "facing=south": { "model": "scp:block/props/chamber2blabel", "y":270},
+    "facing=west":  { "model": "scp:block/props/chamber2blabel", "y":0},
+    "facing=east":  { "model": "scp:block/props/chamber2blabel", "y":180}
+  }
+}

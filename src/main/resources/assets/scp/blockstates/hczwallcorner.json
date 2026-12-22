@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/props/hczwallcorner", "y":90},
+    "facing=south": { "model": "scp:block/props/hczwallcorner", "y":270},
+    "facing=west":  { "model": "scp:block/props/hczwallcorner", "y":0},
+    "facing=east":  { "model": "scp:block/props/hczwallcorner", "y":180}
+  }
+}

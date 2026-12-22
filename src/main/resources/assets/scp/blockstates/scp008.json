@@ -1,0 +1,43 @@
+{
+  "variants": {
+    "facing=east,half=lower,hinge=right,open=false":  { "model": "scp:block/props/scp008", "y":180 },
+    "facing=west,half=lower,hinge=right,open=false":  { "model": "scp:block/props/scp008", "y":0 },
+    "facing=north,half=lower,hinge=right,open=false": { "model": "scp:block/props/scp008", "y":90},
+    "facing=south,half=lower,hinge=right,open=false": { "model": "scp:block/props/scp008", "y":270 },
+
+    "facing=east,half=upper,hinge=right,open=false":  { "model": "scp:block/props/scp008topclosed", "y":180 },
+    "facing=west,half=upper,hinge=right,open=false":  { "model": "scp:block/props/scp008topclosed", "y":0 },
+    "facing=north,half=upper,hinge=right,open=false": { "model": "scp:block/props/scp008topclosed", "y":90},
+    "facing=south,half=upper,hinge=right,open=false": { "model": "scp:block/props/scp008topclosed", "y":270 },
+
+    "facing=east,half=lower,hinge=right,open=true":  { "model": "scp:block/props/scp008", "y":180 },
+    "facing=west,half=lower,hinge=right,open=true":  { "model": "scp:block/props/scp008", "y":0 },
+    "facing=north,half=lower,hinge=right,open=true": { "model": "scp:block/props/scp008", "y":90},
+    "facing=south,half=lower,hinge=right,open=true": { "model": "scp:block/props/scp008", "y":270 },
+
+    "facing=east,half=upper,hinge=right,open=true":  { "model": "scp:block/props/scp008topopen", "y":180 },
+    "facing=west,half=upper,hinge=right,open=true":  { "model": "scp:block/props/scp008topopen", "y":0 },
+    "facing=north,half=upper,hinge=right,open=true": { "model": "scp:block/props/scp008topopen", "y":90},
+    "facing=south,half=upper,hinge=right,open=true": { "model": "scp:block/props/scp008topopen", "y":270 },
+
+    "facing=east,half=lower,hinge=left,open=false":  { "model": "scp:block/props/scp008", "y":180 },
+    "facing=west,half=lower,hinge=left,open=false":  { "model": "scp:block/props/scp008", "y":0 },
+    "facing=north,half=lower,hinge=left,open=false": { "model": "scp:block/props/scp008", "y":90},
+    "facing=south,half=lower,hinge=left,open=false": { "model": "scp:block/props/scp008", "y":270 },
+
+    "facing=east,half=upper,hinge=left,open=false":  { "model": "scp:block/props/scp008topclosed", "y":180 },
+    "facing=west,half=upper,hinge=left,open=false":  { "model": "scp:block/props/scp008topclosed", "y":0 },
+    "facing=north,half=upper,hinge=left,open=false": { "model": "scp:block/props/scp008topclosed", "y":90},
+    "facing=south,half=upper,hinge=left,open=false": { "model": "scp:block/props/scp008topclosed", "y":270 },
+
+    "facing=east,half=lower,hinge=left,open=true":  { "model": "scp:block/props/scp008", "y":180 },
+    "facing=west,half=lower,hinge=left,open=true":  { "model": "scp:block/props/scp008", "y":0 },
+    "facing=north,half=lower,hinge=left,open=true": { "model": "scp:block/props/scp008", "y":90},
+    "facing=south,half=lower,hinge=left,open=true": { "model": "scp:block/props/scp008", "y":270 },
+
+    "facing=east,half=upper,hinge=left,open=true":  { "model": "scp:block/props/scp008topopen", "y":180 },
+    "facing=west,half=upper,hinge=left,open=true":  { "model": "scp:block/props/scp008topopen", "y":0 },
+    "facing=north,half=upper,hinge=left,open=true": { "model": "scp:block/props/scp008topopen", "y":90},
+    "facing=south,half=upper,hinge=left,open=true": { "model": "scp:block/props/scp008topopen", "y":270 }
+  }
+}

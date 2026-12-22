@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/doors/bdoor/bdoor_mr", "y":90},
+    "facing=south": { "model": "scp:block/doors/bdoor/bdoor_mr", "y":270 },
+    "facing=west":  { "model": "scp:block/doors/bdoor/bdoor_mr", "y":0 },
+    "facing=east":  { "model": "scp:block/doors/bdoor/bdoor_mr", "y":180 }
+  }
+}

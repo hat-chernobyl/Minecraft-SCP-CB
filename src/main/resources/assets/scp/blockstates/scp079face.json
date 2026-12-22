@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/props/scp079face", "y":0},
+    "facing=south": { "model": "scp:block/props/scp079face", "y":180 },
+    "facing=west":  { "model": "scp:block/props/scp079face", "y":270 },
+    "facing=east":  { "model": "scp:block/props/scp079face", "y":90 }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "scp:block/props/electricity", "y":0},
+    "facing=south": { "model": "scp:block/props/electricity", "y":180 },
+    "facing=west":  { "model": "scp:block/props/electricity", "y":90 },
+    "facing=east":  { "model": "scp:block/props/electricity", "y":270 }
+  }
+}

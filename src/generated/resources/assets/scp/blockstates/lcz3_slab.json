@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "scp:block/lcz3_slab"
+    },
+    "type=double": {
+      "model": "scp:block/lcz3"
+    },
+    "type=top": {
+      "model": "scp:block/lcz3_slab_top"
+    }
+  }
+}

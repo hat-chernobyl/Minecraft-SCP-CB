@@ -1,0 +1,1076 @@
+{
+  "music.intro" : {
+    "sounds": [{"name":"scp:scp_music/intro", "attenuation_distance:": 32000}]
+  },
+  "music.lcz" : {
+    "sounds": [{"name":"scp:scp_music/lcz", "attenuation_distance:": 32000}]
+  },
+  "music.hcz" : {
+    "sounds": [{"name":"scp:scp_music/hcz", "attenuation_distance:": 32000}]
+  },
+  "music.ez" : {
+    "sounds": [{"name":"scp:scp_music/ez", "attenuation_distance:": 32000}]
+  },
+  "music.gatea" : {
+    "sounds": [{"name":"scp:scp_music/gatea", "attenuation_distance:": 32000}]
+  },
+  "music.gateb1" : {
+    "sounds": [{"name":"scp:scp_music/gateb1", "attenuation_distance:": 32000}]
+  },
+  "music.gateb2" : {
+    "sounds": [{"name":"scp:scp_music/gateb2", "attenuation_distance:": 32000}]
+  },
+  "music.914" : {
+    "sounds": [{"name":"scp:scp_music/914", "attenuation_distance:": 32000}]
+  },
+  "music.895" : {
+    "sounds": [{"name":"scp:scp_music/895", "attenuation_distance:": 32000}]
+  },
+  "music.205" : {
+    "sounds": [{"name":"scp:scp_music/205", "attenuation_distance:": 32000}]
+  },
+  "music.1123" : {
+    "sounds": [{"name":"scp:scp_music/1123", "attenuation_distance:": 32000}]
+  },
+  "music.8601" : {
+    "sounds": [{"name":"scp:scp_music/8601", "attenuation_distance:": 32000}]
+  },
+  "music.1499" : {
+    "sounds": [{"name":"scp:scp_music/1499", "attenuation_distance:": 32000}]
+  },
+  "music.012" : {
+    "sounds": [{"name":"scp:scp_music/012", "attenuation_distance:": 32000}]
+  },
+  "music.079" : {
+    "sounds": [{"name":"scp:scp_music/079", "attenuation_distance:": 32000}]
+  },
+  "music.golgotha" : {
+    "sounds": [{"name":"scp:scp_music/golgotha", "attenuation_distance:": 32000}]
+  },
+  "music.storage" : {
+    "sounds": [{"name":"scp:scp_music/storage", "attenuation_distance:": 32000}]
+  },
+  "music.havemercy" : {
+    "sounds": [{"name":"scp:scp_music/havemercy", "attenuation_distance:": 32000}]
+  },
+  "music.saveme" : {
+    "sounds": [{"name":"scp:scp_music/save_me", "attenuation_distance:": 32000}]
+  },
+  "music.pd" : {
+    "sounds": [{"name":"scp:scp_music/pd", "attenuation_distance:": 32000}]
+  },
+  "music.pdtrench" : {
+    "sounds": [{"name":"scp:scp_music/pdtrench", "attenuation_distance:": 32000}]
+  },
+  "music.106chase" : {
+    "sounds": [{"name":"scp:scp_music/106chase", "attenuation_distance:": 32000}]
+  },
+  "music.049chase" : {
+    "sounds": [{"name":"scp:scp_music/049chase", "attenuation_distance:": 32000}]
+  },
+  "music.1499chase" : {
+    "sounds": [{"name":"scp:scp_music/1499danger", "attenuation_distance:": 32000}]
+  },
+  "music.8601chase" : {
+    "sounds": [{"name":"scp:scp_music/8601chase", "attenuation_distance:": 32000}]
+  },
+  "gatea.106escape" : {
+    "sounds": ["scp:endings/gatea/106escape"]
+  },
+  "gatea.106retreat" : {
+    "sounds": ["scp:endings/gatea/106retreat"]
+  },
+  "gatea.bell1" : {
+    "sounds": ["scp:endings/gatea/bell1"]
+  },
+  "gatea.bell2" : {
+    "sounds": ["scp:endings/gatea/bell2"]
+  },
+  "gatea.ci" : {
+    "sounds": ["scp:endings/gatea/ci"]
+  },
+  "gatea.endinga1" : {
+    "sounds": ["scp:endings/gatea/endinga1"]
+  },
+  "gatea.endinga2" : {
+    "sounds": ["scp:endings/gatea/endinga2"]
+  },
+  "gatea.franklin" : {
+    "sounds": ["scp:endings/gatea/franklin"]
+  },
+  "gatea.turret" : {
+    "sounds": ["scp:endings/gatea/turret"]
+  },
+  "gatea.stop" : {
+    "sounds": ["scp:endings/gatea/stop"]
+  },
+  "gateb.682battle" : {
+    "sounds": ["scp:endings/gateb/682battle"]
+  },
+  "gateb.alphafail" : {
+    "sounds": ["scp:endings/gateb/alphafail"]
+  },
+  "gateb.alphastart" : {
+    "sounds": ["scp:endings/gateb/alphastart"]
+  },
+  "gateb.endingb1" : {
+    "sounds": ["scp:endings/gateb/endingb1"]
+  },
+  "gateb.endingb2" : {
+    "sounds": ["scp:endings/gateb/endingb2"]
+  },
+  "gateb.endingb3" : {
+    "sounds": ["scp:endings/gateb/endingb3"]
+  },
+  "gateb.shot" : {
+    "sounds": ["scp:endings/gateb/shot"]
+  },
+  "gateb.nuke1" : {
+    "sounds": ["scp:endings/gateb/nuke1"]
+  },
+  "gateb.nuke2" : {
+    "sounds": ["scp:endings/gateb/nuke2"]
+  },
+  "gateb.playerdetect" : {
+    "sounds": ["scp:endings/gateb/playerdetect"]
+  },
+  "gateb.siren" : {
+    "sounds": ["scp:endings/gateb/siren"]
+  },
+  "173.vent" : {
+    "sounds": ["scp:scp/173/vent"]
+  },
+  "682.roar" : {
+    "sounds": ["scp:scp/682/roar"]
+  },
+  "096.elevator" : {
+    "sounds": ["scp:scp/096/elevator"]
+  },
+  "096.idle" : {
+    "sounds": ["scp:scp/096/idle"]
+  },
+  "music.096chase" : {
+    "sounds": ["scp:scp_music/096chase"]
+  },
+  "096.rage" : {
+    "sounds": ["scp:scp/096/rage"]
+  },
+  "096.seen" : {
+    "sounds": ["scp:scp/096/seen"]
+  },
+  "096.scream" : {
+    "sounds": ["scp:scp/096/scream"]
+  },
+  "049.chamber" : {
+    "sounds": ["scp:scp/049/chamber"]
+  },
+  "049.spawn" : {
+    "sounds": ["scp:scp/049/spawn"]
+  },
+  "049.zombie" : {
+    "sounds": ["scp:scp/049/zombiebreathe"]
+  },
+  "plague_step" : {
+    "sounds": ["scp:scp/049/step1", "scp:scp/049/step2", "scp:scp/049/step3"]
+  },
+  "049.chase" : {
+    "sounds": ["scp:scp/049/spotted1", "scp:scp/049/spotted2", "scp:scp/049/spotted3", "scp:scp/049/spotted4", "scp:scp/049/spotted5", "scp:scp/049/spotted6", "scp:scp/049/spotted7"]
+  },
+  "049.searching" : {
+    "sounds": ["scp:scp/049/searching1", "scp:scp/049/searching2", "scp:scp/049/searching3", "scp:scp/049/searching4", "scp:scp/049/searching5", "scp:scp/049/searching6", "scp:scp/049/searching7"]
+  },
+  "049.kidnap" : {
+    "sounds": ["scp:scp/049/kidnap1", "scp:scp/049/kidnap2"]
+  },
+  "513.ring" : {
+    "sounds": ["scp:scp/513/bell1", "scp:scp/513/bell3", "scp:scp/513/bell2"]
+  },
+  "513.refine" : {
+  "sounds": ["scp:scp/513/refine"]
+  },
+  "914.refine" : {
+    "sounds": ["scp:scp/914/refine"]
+  },
+  "106.mag_up" : {
+    "sounds": ["scp:scp/106/chamber/mag_up"]
+  },
+  "106.mag_down" : {
+    "sounds": ["scp:scp/106/chamber/mag_down"]
+  },
+  "106.lureidle" : {
+    "sounds": ["scp:scp/106/chamber/idle1", "scp:scp/106/chamber/idle2", "scp:scp/106/chamber/idle3", "scp:scp/106/chamber/idle4", "scp:scp/106/chamber/idle5", "scp:scp/106/chamber/idle6"]
+  },
+  "106.sniffle" : {
+    "sounds": [{"name":"scp:scp/106/chamber/sniffle", "attenuation_distance:": 32000}]
+  },
+  "106.femur" : {
+    "sounds": [{"name":"scp:scp/106/chamber/aaa", "attenuation_distance:": 32000}]
+  },
+  "106.femur2" : {
+    "sounds": [{"name":"scp:scp/106/chamber/aaa2", "attenuation_distance:": 32000}]
+  },
+  "106.leave" : {
+    "sounds": [{"name":"scp:scp/106/dissapear", "attenuation_distance:": 32000}]
+  },
+  "106.spawn" : {
+    "sounds": [{"name":"scp:scp/106/spawndecay", "attenuation_distance:": 32000}]
+  },
+  "106.pdescape" : {
+    "sounds": [{"name":"scp:scp/106/pdescape", "attenuation_distance:": 32000}]
+  },
+  "106.pdenter" : {
+    "sounds": [{"name":"scp:scp/106/pdenter", "attenuation_distance:": 32000}]
+  },
+  "106.decay" : {
+    "sounds": [{"name":"scp:scp/106/decay"}]
+  },
+  "oldman_ambient" : {
+    "sounds": ["scp:scp/106/laugh"]
+  },
+  "oldman_hurt" : {
+    "sounds": ["scp:scp/106/laugh"]
+  },
+  "oldman_death" : {
+    "sounds": ["scp:scp/106/laugh"]
+  },
+  "oldman_step" : {
+    "subtitles": "sounds.scp.pd_block_step",
+    "sounds": [
+      "scp:pd_block/steppd1",
+      "scp:pd_block/steppd2",
+      "scp:pdl_block/steppd3"
+    ]
+  },
+  "106.breathe" : {
+    "sounds": ["scp:scp/106/breathe"]
+  },
+  "079.broadcast" : {
+    "sounds": ["scp:scp/079/broadcast1", "scp:scp/079/broadcast2", "scp:scp/079/broadcast3", "scp:scp/079/broadcast4", "scp:scp/079/broadcast5", "scp:scp/079/broadcast6", "scp:scp/079/broadcast7"]
+  },
+  "079.speech" : {
+    "sounds": ["scp:scp/079/speech"]
+  },
+  "079.open" : {
+    "sounds": ["scp:scp/079/open"]
+  },
+  "079.ok" : {
+    "sounds": ["scp:scp/079/refuse"]
+  },
+  "079.warning" : {
+    "sounds": ["scp:scp/079/warning"]
+  },
+  "1123.touch" : {
+    "sounds": ["scp:scp/1123/touch"]
+  },
+  "1123.horror" : {
+    "sounds": ["scp:scp/1123/horror"]
+  },
+  "1123.officer1" : {
+    "sounds": ["scp:scp/1123/officer1"]
+  },
+  "1123.officer2" : {
+    "sounds": ["scp:scp/1123/officer2"]
+  },
+  "1123.officer3" : {
+    "sounds": ["scp:scp/1123/officer3"]
+  },
+  "1123.gunshot" : {
+    "sounds": ["scp:scp/1123/gunshot"]
+  },
+  "1162.exchange" : {
+    "sounds": ["scp:scp/1162/exchange1", "scp:scp/1162/exchange2", "scp:scp/1162/exchange3", "scp:scp/1162/exchange4", "scp:scp/1162/exchange5"]
+  },
+  "events.096" : {
+    "sounds": [{"name":"scp:scp/events/096", "attenuation_distance:": 32000}]
+  },
+  "events.0961" : {
+    "sounds": [{"name":"scp:scp/events/0961", "attenuation_distance:": 32000}]
+  },
+  "events.0962" : {
+    "sounds": [{"name":"scp:scp/events/0962", "attenuation_distance:": 32000}]
+  },
+  "events.049sr1" : {
+    "sounds": [{"name":"scp:scp/events/049sr1", "attenuation_distance:": 32000}]
+  },
+  "events.049sr2" : {
+    "sounds": [{"name":"scp:scp/events/049sr2", "attenuation_distance:": 32000}]
+  },
+  "character.ulgrin.1" : {
+    "sounds": ["scp:characters/ulgrin/intro1"]
+  },
+  "character.ulgrin.2" : {
+    "sounds": ["scp:characters/ulgrin/intro2"]
+  },
+  "character.ulgrin.3" : {
+    "sounds": ["scp:characters/ulgrin/intro3", "scp:characters/ulgrin/intro3.5"]
+  },
+  "character.ulgrin.4" : {
+    "sounds": ["scp:characters/ulgrin/intro4"]
+  },
+  "character.ulgrin.5" : {
+    "sounds": ["scp:characters/ulgrin/btw"]
+  },
+  "character.ulgrin.cellrefuse1" : {
+    "sounds": ["scp:characters/ulgrin/cellrefuse1"]
+  },
+  "character.ulgrin.cellrefuse2" : {
+    "sounds": ["scp:characters/ulgrin/cellrefuse2"]
+  },
+  "character.ulgrin.cellrefusekill" : {
+    "sounds": ["scp:characters/ulgrin/cellrefuse3", "scp:characters/ulgrin/cellrefuse4"]
+  },
+  "character.ulgrin.escortrun1" : {
+    "sounds": ["scp:characters/ulgrin/escortrun1"]
+  },
+  "character.ulgrin.escortrun2" : {
+    "sounds": ["scp:characters/ulgrin/escortrun2", "scp:characters/ulgrin/escortrun3"]
+  },
+  "character.ulgrin.escortrun3" : {
+    "sounds": ["scp:characters/ulgrin/escortrun4", "scp:characters/ulgrin/escortrun5"]
+  },
+  "character.ulgrin.escortrunkill" : {
+    "sounds": ["scp:characters/ulgrin/escortrunkill1", "scp:characters/ulgrin/escortrunkill2"]
+  },
+  "character.ulgrin.escortrunterm" : {
+    "sounds": ["scp:characters/ulgrin/escortrunterm"]
+  },
+  "character.ulgrin.conversation" : {
+    "sounds": ["scp:characters/ulgrin/conversation1", "scp:characters/ulgrin/conversation2", "scp:characters/ulgrin/conversation3", "scp:characters/ulgrin/conversation4", "scp:characters/ulgrin/conversation5"]
+  },
+  "character.balcony.alert" : {
+    "sounds": ["scp:characters/balcony/alert1", "scp:characters/balcony/alert2"]
+  },
+  "character.balcony.wtf" : {
+    "sounds": ["scp:characters/balcony/wtf1", "scp:characters/balcony/wtf2"]
+  },
+  "character.balcony.ohshit" : {
+    "sounds": ["scp:characters/balcony/ohshit"]
+  },
+  "character.franklin.1" : {
+    "sounds": ["scp:characters/franklin/1"]
+  },
+  "character.franklin.2" : {
+    "sounds": ["scp:characters/franklin/2"]
+  },
+  "character.franklin.3" : {
+    "sounds": ["scp:characters/franklin/3"]
+  },
+  "character.franklin.refuse1" : {
+    "sounds": ["scp:characters/franklin/refuse1"]
+  },
+  "character.franklin.refuse2" : {
+    "sounds": ["scp:characters/franklin/refuse2"]
+  },
+  "character.franklin.refusekill" : {
+    "sounds": ["scp:characters/franklin/refusekill"]
+  },
+  "character.dlcass.dontlike" : {
+    "sounds": ["scp:characters/dclass/dontlike"]
+  },
+  "character.dlcass.whatthe" : {
+    "sounds": ["scp:characters/dclass/whatthe"]
+  },
+  "character.scientist.emily" : {
+    "sounds": ["scp:characters/scientist/emily"]
+  },
+  "player.hurt1" : {
+    "sounds": ["scp:d9341/hurt1"]
+  },
+  "player.hurt2" : {
+    "sounds": ["scp:d9341/hurt2"]
+  },
+  "player.hurt3" : {
+    "sounds": ["scp:d9341/hurt3"]
+  },
+  "player.hurt4" : {
+    "sounds": ["scp:d9341/hurt4"]
+  },
+  "player.fall" : {
+    "sounds": ["scp:d9341/fall"]
+  },
+  "player.useitem" : {
+    "sounds": ["scp:d9341/useitem"]
+  },
+  "player.bodyhorror" : {
+    "sounds": ["scp:d9341/bodyhorror1", "scp:d9341/bodyhorror2", "scp:d9341/bodyhorror3", "scp:d9341/bodyhorror4"]
+  },
+  "player.blooddrip" : {
+    "sounds": ["scp:d9341/blooddrip1", "scp:d9341/blooddrip2", "scp:d9341/blooddrip3", "scp:d9341/blooddrip4"]
+  },
+  "puton" : {
+    "sounds": ["scp:d9341/puton"]
+  },
+  "funny.teto" : {
+    "sounds": [{"name":"scp:horror/teto", "attenuation_distance:": 32000}]
+  },
+  "intro.fall" : {
+    "sounds": [{"name":"scp:general/fall", "attenuation_distance:": 32000}]
+  },
+  "intro.confirm" : {
+    "sounds": [{"name":"scp:general/confirm", "attenuation_distance:": 32000}]
+  },
+  "horror.pandyspawn" : {
+    "sounds": [{"name":"scp:horror/pandy/spawn", "attenuation_distance:": 32000}]
+  },
+  "horror.pandyattack" : {
+    "sounds": [{"name":"scp:horror/pandy/attack", "attenuation_distance:": 32000}]
+  },
+  "horror.0" : {
+    "sounds": [{"name":"scp:horror/horror0", "attenuation_distance:": 32000}]
+  },
+  "horror.1" : {
+    "sounds": [{"name":"scp:horror/horror1", "attenuation_distance:": 32000}]
+  },
+  "horror.2" : {
+    "sounds": [{"name":"scp:horror/horror2", "attenuation_distance:": 32000}]
+  },
+  "horror.3" : {
+    "sounds": [{"name":"scp:horror/horror3", "attenuation_distance:": 32000}]
+  },
+  "horror.4" : {
+    "sounds": [{"name":"scp:horror/horror4", "attenuation_distance:": 32000}]
+  },
+  "horror.5" : {
+    "sounds": [{"name":"scp:horror/horror5", "attenuation_distance:": 32000}]
+  },
+  "horror.6" : {
+    "sounds": [{"name":"scp:horror/horror6", "attenuation_distance:": 32000}]
+  },
+  "horror.7" : {
+    "sounds": [{"name":"scp:horror/horror7", "attenuation_distance:": 32000}]
+  },
+  "horror.8" : {
+    "sounds": [{"name":"scp:horror/horror8", "attenuation_distance:": 32000}]
+  },
+  "horror.load" : {
+    "sounds": [{"name":"scp:horror/horrorload", "attenuation_distance:": 32000}]
+  },
+  "horror.see173" : {
+    "sounds": [{"name":"scp:horror/see173", "attenuation_distance:": 32000}]
+  },
+  "horror.horrorintro" : {
+    "sounds": [{"name":"scp:horror/horrorintro", "attenuation_distance:": 32000}]
+  },
+  "intro.cb1" : {
+    "sounds": [{"name":"scp:intro/cb1", "attenuation_distance:": 32000}]
+  },
+  "intro.cb2" : {
+    "sounds": [{"name":"scp:intro/cb2", "attenuation_distance:": 32000}]
+  },
+  "intro.cb3" : {
+    "sounds": [{"name":"scp:intro/cb3", "attenuation_distance:": 32000}]
+  },
+  "intro.cb4" : {
+    "sounds": [{"name":"scp:intro/cb4", "attenuation_distance:": 32000}]
+  },
+  "intro.cb5" : {
+    "sounds": [{"name":"scp:intro/cb5", "attenuation_distance:": 32000}]
+  },
+  "intro.cb6" : {
+    "sounds": [{"name":"scp:intro/cb6", "attenuation_distance:": 32000}]
+  },
+  "intro.cb7" : {
+    "sounds": [{"name":"scp:intro/cb7", "attenuation_distance:": 32000}]
+  },
+  "intro.cb8" : {
+    "sounds": [{"name":"scp:intro/cb8", "attenuation_distance:": 32000}]
+  },
+  "intro.cb9" : {
+    "sounds": [{"name":"scp:intro/cb9", "attenuation_distance:": 32000}]
+  },
+  "intro.cb10" : {
+    "sounds": [{"name":"scp:intro/cb10", "attenuation_distance:": 32000}]
+  },
+  "intro.cb11" : {
+    "sounds": [{"name":"scp:intro/cb11", "attenuation_distance:": 32000}]
+  },
+  "intro.what" : {
+    "sounds": ["scp:intro/what"]
+  },
+  "intro.attention" : {
+    "sounds": ["scp:intro/attention"]
+  },
+  "intro.announcement" : {
+    "sounds": ["scp:intro/announcement1"]
+  },
+  "intro.scripted" : {
+    "sounds": ["scp:intro/scripted1"]
+  },
+  "intro.escape1" : {
+    "sounds": ["scp:intro/escape1"]
+  },
+  "intro.escape2" : {
+    "sounds": ["scp:intro/escape2"]
+  },
+  "ntf.announce1" : {
+    "sounds": ["scp:ntf/announce1"]
+  },
+  "ntf.announce2" : {
+    "sounds": ["scp:ntf/announce2"]
+  },
+  "ntf.announce3" : {
+    "sounds": ["scp:ntf/announce3"]
+  },
+  "ntf.camera1" : {
+    "sounds": ["scp:ntf/camera1"]
+  },
+  "ntf.camera2" : {
+    "sounds": ["scp:ntf/camera2"]
+  },
+  "ntf.camera3" : {
+    "sounds": ["scp:ntf/camera3"]
+  },
+  "ntf.camera4" : {
+    "sounds": ["scp:ntf/camera4"]
+  },
+  "ntf.threat1" : {
+    "sounds": ["scp:ntf/threat0"]
+  },
+  "ntf.threatfinal" : {
+    "sounds": ["scp:ntf/threat1"]
+  },
+  "ntf.106contained" : {
+    "sounds": ["scp:ntf/106contained"]
+  },
+  "ntf.173contained" : {
+    "sounds": ["scp:ntf/173contained"]
+  },
+  "general.bulb" : {
+    "sounds": [{"name":"scp:general/bulb", "attenuation_distance:": 32000}]
+  },
+  "general.gunshot" : {
+    "sounds": ["scp:general/gunshot", "scp:general/gunshot2"]
+  },
+  "shoot" : {
+    "subtitles": "sounds.scp.general.shoot",
+    "sounds": [
+      "scp:general/gunshot"
+    ]
+  },
+  "general.glassbreak" : {
+    "sounds": ["scp:general/glassbreak"]
+  },
+  "general.static" : {
+    "sounds": [{"name":"scp:general/static", "attenuation_distance:": 32000}]
+  },
+  "general.bodyfall" : {
+    "sounds": ["scp:general/bodyfall"]
+  },
+  "general.camera" : {
+    "sounds": ["scp:general/camera"]
+  },
+  "general.locker" : {
+    "sounds": ["scp:general/locker"]
+  },
+  "general.lights" : {
+    "sounds": ["scp:general/lights"]
+  },
+  "general.lights2" : {
+    "sounds": ["scp:general/lightshut"]
+  },
+  "general.flicker" : {
+    "sounds": ["scp:general/flicker1", "scp:general/flicker2", "scp:general/flicker3"]
+  },
+  "general.water" : {
+    "sounds": ["scp:general/water"]
+  },
+  "general.air" : {
+    "sounds": ["scp:general/airlock"]
+  },
+  "general.alarm" : {
+    "sounds": ["scp:general/alarm"]
+  },
+  "general.alarm2" : {
+    "sounds": ["scp:general/alarm2"]
+  },
+  "general.nuke" : {
+    "sounds": ["scp:general/nuke"]
+  },
+  "general.save" : {
+    "sounds": ["scp:general/save"]
+  },
+  "door.860budge" : {
+    "sounds": ["scp:door/budge"]
+  },
+  "door.860open" : {
+    "sounds": ["scp:door/860open"]
+  },
+  "door.860close" : {
+    "sounds": ["scp:door/860close"]
+  },
+  "door.bdoor_open" : {
+    "sounds": ["scp:door/b_door_open"]
+  },
+  "door.bdoor_close" : {
+    "sounds": ["scp:door/b_door_close"]
+  },
+  "door.bdoor_error" : {
+    "sounds": ["scp:door/b_door_error"]
+  },
+  "door.error" : {
+    "sounds": ["scp:door/079"]
+  },
+  "door.elevator_close" : {
+    "sounds": ["scp:door/elevator_close"]
+  },
+  "door.elevator_open" : {
+    "sounds": ["scp:door/elevator_open"]
+  },
+  "door.elevator_jingle" : {
+    "sounds": ["scp:door/elevator_jingle"]
+  },
+  "door.elevator_move" : {
+    "sounds": ["scp:door/elevator_move"]
+  },
+  "door.checkpoint_door" : {
+    "sounds": ["scp:door/checkpoint_door"]
+  },
+  "door.close" : {
+    "sounds": ["scp:door/door_close"]
+  },
+  "door.open" : {
+    "sounds": ["scp:door/door_open"]
+  },
+  "door.hvdoor_open" : {
+    "sounds": ["scp:door/hvdoor_open"]
+  },
+  "door.hvdoor_close" : {
+    "sounds": ["scp:door/hvdoor_close"]
+  },
+  "door.keycard" : {
+    "sounds": ["scp:door/keycard"]
+  },
+  "door.keycard2" : {
+    "sounds": ["scp:door/keycard2"]
+  },
+  "door.scanner" : {
+    "sounds": ["scp:door/scanner"]
+  },
+  "door.scanner2" : {
+    "sounds": ["scp:door/scanner2"]
+  },
+  "tesla.idle" : {
+    "sounds": ["scp:tesla/idle"]
+  },
+  "tesla.powerup" : {
+    "sounds": ["scp:tesla/powerup"]
+  },
+  "tesla.shock" : {
+    "sounds": ["scp:tesla/shock"]
+  },
+  "tesla.wind" : {
+    "sounds": ["scp:tesla/windup"]
+  },
+  "ambience.ventilation" : {
+    "sounds": ["scp:ambience/ventilation"]
+  },
+  "ambience.rumble" : {
+    "sounds": ["scp:ambience/general"]
+  },
+  "ambience.fan" : {
+    "sounds": ["scp:ambience/fan"]
+  },
+  "ambience.smoke" : {
+    "sounds": ["scp:ambience/smoke"]
+  },
+  "ambience.fuel" : {
+    "sounds": ["scp:ambience/fuelpump"]
+  },
+  "ambience.tozone2" : {
+    "sounds": ["scp:ambience/tozone2"]
+  },
+  "ambience.tozone3" : {
+    "sounds": ["scp:ambience/tozone3"]
+  },
+  "ambience.commotion1" : {
+    "sounds": ["scp:ambience/commotion/commotion1"]
+  },
+  "ambience.commotion2" : {
+    "sounds": ["scp:ambience/commotion/commotion2"]
+  },
+  "ambience.commotion3" : {
+    "sounds": ["scp:ambience/commotion/commotion3"]
+  },
+  "ambience.commotion4" : {
+    "sounds": ["scp:ambience/commotion/commotion4"]
+  },
+  "ambience.commotion5" : {
+    "sounds": ["scp:ambience/commotion/commotion5"]
+  },
+  "ambience.commotion6" : {
+    "sounds": ["scp:ambience/commotion/commotion6"]
+  },
+  "ambience.commotion7" : {
+    "sounds": ["scp:ambience/commotion/commotion7"]
+  },
+  "ambience.commotion8" : {
+    "sounds": ["scp:ambience/commotion/commotion8"]
+  },
+  "ambience.commotion9" : {
+    "sounds": ["scp:ambience/commotion/commotion9"]
+  },
+  "ambience.commotion10" : {
+    "sounds": ["scp:ambience/commotion/commotion10"]
+  },
+  "ambience.commotion11" : {
+    "sounds": ["scp:ambience/commotion/commotion11"]
+  },
+  "ambience.commotion12" : {
+    "sounds": ["scp:ambience/commotion/commotion12"]
+  },
+  "ambience.commotion13" : {
+    "sounds": ["scp:ambience/commotion/commotion13"]
+  },
+  "ambience.commotion14" : {
+    "sounds": ["scp:ambience/commotion/commotion14"]
+  },
+  "ambience.commotion15" : {
+    "sounds": ["scp:ambience/commotion/commotion15"]
+  },
+  "ambience.commotion16" : {
+    "sounds": ["scp:ambience/commotion/commotion16"]
+  },
+  "ambience.commotion17" : {
+    "sounds": ["scp:ambience/commotion/commotion17"]
+  },
+  "ambience.commotion18" : {
+    "sounds": ["scp:ambience/commotion/commotion18"]
+  },
+  "ambience.commotion19" : {
+    "sounds": ["scp:ambience/commotion/commotion19"]
+  },
+  "ambience.commotion20" : {
+    "sounds": ["scp:ambience/commotion/commotion20"]
+  },
+  "ambience.commotion21" : {
+    "sounds": ["scp:ambience/commotion/commotion21"]
+  },
+  "ambience.commotion22" : {
+    "sounds": ["scp:ambience/commotion/commotion22"]
+  },
+  "ambience.commotion23" : {
+    "sounds": ["scp:ambience/commotion/commotion23"]
+  },
+  "ambience.commotion24" : {
+    "sounds": ["scp:ambience/commotion/commotion24"]
+  },
+  "ambience.commotion25" : {
+    "sounds": ["scp:ambience/commotion/commotion25"]
+  },
+  "ambience.general" : {
+    "sounds": ["scp:ambience/general/ambient1", "scp:ambience/general/ambient2", "scp:ambience/general/ambient3", "scp:ambience/general/ambient4", "scp:ambience/general/ambient5","scp:ambience/general/ambient6", "scp:ambience/general/ambient7" ,"scp:ambience/general/ambient8" ,"scp:ambience/general/ambient9", "scp:ambience/general/ambient10", "scp:ambience/general/ambient11", "scp:ambience/general/ambient12","scp:ambience/general/ambient13" ,"scp:ambience/general/ambient14","scp:ambience/general/ambient15"]
+  },
+  "ambience.prebreach" : {
+    "sounds": ["scp:ambience/prebreach/ambient1", "scp:ambience/prebreach/ambient2", "scp:ambience/prebreach/ambient3", "scp:ambience/prebreach/ambient4", "scp:ambience/prebreach/ambient5"]
+  },
+  "ambience.zone1" : {
+    "sounds": ["scp:ambience/zone1/ambient1", "scp:ambience/zone1/ambient2", "scp:ambience/zone1/ambient3", "scp:ambience/zone1/ambient4", "scp:ambience/zone1/ambient5","scp:ambience/zone1/ambient6", "scp:ambience/zone1/ambient7" ,"scp:ambience/zone1/ambient8" ,"scp:ambience/zone1/ambient9", "scp:ambience/zone1/ambient10", "scp:ambience/zone1/ambient11"]
+  },
+  "ambience.zone2" : {
+    "sounds": ["scp:ambience/zone2/ambient1", "scp:ambience/zone2/ambient2", "scp:ambience/zone2/ambient3", "scp:ambience/zone2/ambient4", "scp:ambience/zone2/ambient5","scp:ambience/zone2/ambient6", "scp:ambience/zone2/ambient7" ,"scp:ambience/zone2/ambient8" ,"scp:ambience/zone2/ambient9", "scp:ambience/zone2/ambient10", "scp:ambience/zone2/ambient11"]
+  },
+  "ambience.zone3" : {
+    "sounds": ["scp:ambience/zone3/ambient1", "scp:ambience/zone3/ambient2", "scp:ambience/zone3/ambient3", "scp:ambience/zone3/ambient4", "scp:ambience/zone3/ambient5","scp:ambience/zone3/ambient6", "scp:ambience/zone3/ambient7" ,"scp:ambience/zone3/ambient8" ,"scp:ambience/zone3/ambient9", "scp:ambience/zone3/ambient10", "scp:ambience/zone3/ambient11", "scp:ambience/zone3/ambient12"]
+  },
+  "door_block_break" : {
+    "subtitles": "sounds.scp.general_block_break",
+    "sounds": [
+      "minecraft:tile/piston/in"
+    ]
+  },
+  "door_block_fall" : {
+    "subtitles": "sounds.scp.general_block_fall",
+    "sounds": [
+      "scp:general_block/fall"
+    ]
+  },
+  "door_block_hit" : {
+    "subtitles": "sounds.scp.general_block_hit",
+    "sounds": [
+      "scp:general_block/hit"
+    ]
+  },"door_block_place" : {
+  "subtitles": "sounds.scp.general_block_place",
+  "sounds": [
+    "scp:general_block/place"
+  ]
+},
+  "door_block_step" : {
+    "subtitles": "sounds.scp.general_block_step",
+    "sounds": [
+      "scp:general_block/step1",
+      "scp:general_block/step2",
+      "scp:general_block/step3",
+      "scp:general_block/step4",
+      "scp:general_block/step5",
+      "scp:general_block/step6",
+      "scp:general_block/step7",
+      "scp:general_block/step8"
+    ]
+  },
+  "general_block_break" : {
+    "subtitles": "sounds.scp.general_block_break",
+    "sounds": [
+      "scp:general_block/break"
+    ]
+  },
+  "general_block_fall" : {
+    "subtitles": "sounds.scp.general_block_fall",
+    "sounds": [
+      "scp:general_block/fall"
+    ]
+  },
+  "general_block_hit" : {
+    "subtitles": "sounds.scp.general_block_hit",
+    "sounds": [
+      "scp:general_block/hit"
+    ]
+  },  "general_block_place" : {
+  "subtitles": "sounds.scp.general_block_place",
+  "sounds": [
+    "scp:general_block/place"
+  ]
+},
+  "general_block_step" : {
+    "subtitles": "sounds.scp.general_block_step",
+    "sounds": [
+      "scp:general_block/step1",
+      "scp:general_block/step2",
+      "scp:general_block/step3",
+      "scp:general_block/step4",
+      "scp:general_block/step5",
+      "scp:general_block/step6",
+      "scp:general_block/step7",
+      "scp:general_block/step8"
+    ]
+  },
+  "metal_block_break" : {
+    "subtitles": "sounds.scp.metal_block_break",
+    "sounds": [
+      "scp:metal_block/break"
+    ]
+  },
+  "metal_block_fall" : {
+    "subtitles": "sounds.scp.metal_block_fall",
+    "sounds": [
+      "scp:metal_block/fall"
+    ]
+  },
+  "metal_block_hit" : {
+    "subtitles": "sounds.scp.metal_block_hit",
+    "sounds": [
+      "scp:metal_block/hit"
+    ]
+  },  "metal_block_place" : {
+  "subtitles": "sounds.scp.metal_block_place",
+  "sounds": [
+    "scp:metal_block/place"
+  ]
+},
+  "metal_block_step" : {
+    "subtitles": "sounds.scp.metal_block_step",
+    "sounds": [
+      "scp:metal_block/stepmetal1",
+      "scp:metal_block/stepmetal2",
+      "scp:metal_block/stepmetal3",
+      "scp:metal_block/stepmetal4",
+      "scp:metal_block/stepmetal5",
+      "scp:metal_block/stepmetal6",
+      "scp:metal_block/stepmetal7",
+      "scp:metal_block/stepmetal8"
+    ]
+  },
+  "pd_block_break" : {
+    "subtitles": "sounds.scp.pd_block_break",
+    "sounds": [
+      "scp:pd_block/steppd1"
+    ]
+  },
+  "pd_block_fall" : {
+    "subtitles": "sounds.scp.pd_block_fall",
+    "sounds": [
+      "scp:pd_block/steppd1"
+    ]
+  },
+  "pd_block_hit" : {
+    "subtitles": "sounds.scp.pd_block_hit",
+    "sounds": [
+      "scp:pd_block/steppd1"
+    ]
+  },  "pd_block_place" : {
+  "subtitles": "sounds.scp.pd_block_place",
+  "sounds": [
+    "scp:pd_block/steppd1"
+  ]
+},
+  "pd_block_step" : {
+    "subtitles": "sounds.scp.pd_block_step",
+    "sounds": [
+      "scp:pd_block/steppd1",
+      "scp:pd_block/steppd2",
+      "scp:pdl_block/steppd3"
+    ]
+  },
+  "forest_block_break" : {
+    "subtitles": "sounds.scp.forest_block_break",
+    "sounds": [
+      "scp:forest_block/stepforest1"
+    ]
+  },
+  "forest_block_fall" : {
+    "subtitles": "sounds.scp.forest_block_fall",
+    "sounds": [
+      "scp:forest_block/stepforest1"
+    ]
+  },
+  "forest_block_hit" : {
+    "subtitles": "sounds.scp.forest_block_hit",
+    "sounds": [
+      "scp:forest_block/stepforest1"
+    ]
+  },  "forest_block_place" : {
+  "subtitles": "sounds.scp.forest_block_place",
+  "sounds": [
+    "scp:forest_block/stepforest1"
+  ]
+},
+  "forest_block_step" : {
+    "subtitles": "sounds.scp.forest_block_step",
+    "sounds": [
+      "scp:forest_block/stepforest1",
+      "scp:forest_block/stepforest2",
+      "scp:forestl_block/stepforest3"
+    ]
+  },
+  "sdoor_close" : {
+    "subtitles": "sounds.scp.sdoor_close",
+    "sounds": [
+      "scp:door/door_close"
+    ]
+  },
+  "sdoor_open" : {
+    "subtitles": "sounds.scp.sdoor_open",
+    "sounds": [
+      "scp:door/door_open"
+    ]
+  },
+  "hdoor_close" : {
+    "subtitles": "sounds.scp.hdoor_close",
+    "sounds": [
+      "scp:door/hdoor_close"
+    ]
+  },
+  "hdoor_open" : {
+    "subtitles": "sounds.scp.hdoor_open",
+    "sounds": [
+      "scp:door/hdoor_open"
+    ]
+  },
+  "sdoor_open173" : {
+    "subtitles": "sounds.scp.sdoor_open173",
+    "sounds": [
+      "scp:door/door_open173"
+    ]
+  },
+  "sdoor_open096" : {
+    "subtitles": "sounds.scp.sdoor_open096",
+    "sounds": [
+      "scp:door/door_open096"
+    ]
+  },
+  "vent_close" : {
+    "subtitles": "sounds.scp.vent_close",
+    "sounds": [
+      "scp:door/door_close"
+    ]
+  },
+  "vent_open" : {
+    "subtitles": "sounds.scp.vent_open",
+    "sounds": [
+      "scp:door/door_open"
+    ]
+  },
+  "scplever_pull" : {
+    "subtitles": "sounds.scp.scplever_pull",
+    "sounds": [
+      "scp:door/scplever_pull"
+    ]
+  },
+  "sbutton_click_off" : {
+    "subtitles": "sounds.scp.sbutton_click_off",
+    "sounds": [
+      "scp:door/button_click_off"
+    ]
+  },
+  "sbutton_click_on" : {
+    "subtitles": "sounds.scp.sbutton_click_on",
+    "sounds": [
+      "scp:door/button_click"
+    ]
+  },
+  "sbutton_click_on2" : {
+    "subtitles": "sounds.scp.sbutton_click_on2",
+    "sounds": [
+      "scp:door/button_click2"
+    ]
+  },
+  "plate_off" : {
+    "subtitles": "sounds.scp.plate_off",
+    "sounds": [
+      "scp:door/button_click"
+    ]
+  },
+  "plate_on" : {
+    "subtitles": "sounds.scp.plate_on",
+    "sounds": [
+      "scp:door/button_click"
+    ]
+  },
+  "statuestatue_ambient" : {
+    "subtitles": "sounds.scp.statue_ambient",
+    "sounds": [
+      "scp:scp/173/rattle1",
+      "scp:scp/173/rattle2",
+      "scp:scp/173/rattle3"
+    ]
+  },
+  "statue_hurt" : {
+    "subtitles": "sounds.scp.statue_hurt",
+    "sounds": [
+      "scp:scp/173/rattle1",
+      "scp:scp/173/rattle2",
+      "scp:scp/173/rattle3"
+    ]
+  },
+  "statue_death" : {
+    "subtitles": "sounds.scp.statue_death",
+    "sounds": [
+      "scp:scp/173/rattle1",
+      "scp:scp/173/rattle2",
+      "scp:scp/173/rattle3"
+    ]
+  },
+  "statue_step" : {
+    "subtitles": "sounds.scp.statue_step",
+    "sounds": [
+      "scp:scp/173/drag"
+    ]
+  },
+  "statue_attack" : {
+    "subtitles": "sounds.scp.statue_attack",
+    "sounds": [
+      "scp:scp/173/neck1", "scp:scp/173/neck2", "scp:scp/173/neck3"
+    ]
+  },
+  "scp_step" : {
+    "subtitles": "sounds.scp.scp_step",
+    "sounds": [
+      "scp:scp/step/step1", "scp:scp/step/step2", "scp:scp/step/step3", "scp:scp/step/step4"
+    ]
+  },
+  "silence" : {
+    "sounds": [
+      "minecraft:tile/piston/in"
+    ]
+  }
+}

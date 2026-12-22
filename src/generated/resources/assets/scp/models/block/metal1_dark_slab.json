@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "scp:block/metal1_dark",
+    "side": "scp:block/metal1_dark",
+    "top": "scp:block/metal1_dark"
+  }
+}
