@@ -1,6 +1,6 @@
-!--THIS IS A WORK IN PROGRESS--!
+# !--THIS IS A WORK IN PROGRESS--!
 
-!--I am a poor college student please forgive--!
+I am a poor college student please forgive for untimely updates.
 
 This Minecraft map is in pair with a mod and datapack.
 
@@ -14,12 +14,12 @@ Currently,
 
 -The elevators to the storage section with SCP939 cannot be used
 
---INSTALLATION--
+# --INSTALLATION--
 
 Simply put the .jar in your mods folder through Forge and unzip the world file into your saves folder. This was designed for 1.20.2
 Additionally, make sure you set Darkness Pulsing to 0% in the accessibility settings.
 
---USAGE--
+# --USAGE--
 
 /function scp:spiral/stop
 Restarts the game. You will lose your progress.
@@ -27,8 +27,8 @@ Restarts the game. You will lose your progress.
 /function scp:generate/run
 Generates a new map.
 
-!!Some/most functions (the two above exempt) will break something if you try to run it by themselves.
-!!I would avoid them unless you know what you're doing.
+**!!Some/most functions (the two above exempt) will break something if you try to run it by themselves.
+!!I would avoid them unless you know what you're doing.**
 
 THE GENERATION SYSTEM IS AN UNOPTIMIZED MESS OF SHIT
 But it gets the job done.
