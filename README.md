@@ -12,7 +12,7 @@ Currently,
 
 -Heavy containment is accessible but will not generate.
 
--The elevators to the storage section with SCP939 cannot be used
+-The elevators to the storage section with SCP939 cannot be used.
 
 # --INSTALLATION--
 
@@ -21,10 +21,10 @@ Additionally, make sure you set Darkness Pulsing to 0% in the accessibility sett
 
 # --USAGE--
 
-/function scp:spiral/stop
+``/function scp:spiral/stop``
 Restarts the game. You will lose your progress.
 
-/function scp:generate/run
+``/function scp:generate/run``
 Generates a new map.
 
 **!!Some/most functions (the two above exempt) will break something if you try to run it by themselves.
