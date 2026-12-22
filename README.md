@@ -4,12 +4,14 @@ This Minecraft map is in pair with a mod and datapack.
 
 This was developed by reverse engineering the original SCP Containment Breach game to the best of my ability.
 
+--INSTALLATION--
 Simply put the .jar in your mods folder through Forge and unzip the world file into your saves folder. This was designed for 1.20.2
+Additionally, make sure you set Darkness Pulsing to 0% in the accessibility settings.
 
 Currently, the Light Containment Zone is more or less complete. 
 Heavy containment is accessible but will not generate.
 
-Datapack related things:
+--USAGE--
 /function scp:spiral/stop
 Restarts the game. You will lose your progress.
 
