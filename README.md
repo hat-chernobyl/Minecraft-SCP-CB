@@ -2,7 +2,7 @@
 
 I am a poor college student please forgive for untimely updates.
 
-This Minecraft map is in pair with a mod and datapack.
+This Minecraft map is in pair with a mod and datapack. Both made by me.
 
 This was developed by reverse engineering the original SCP Containment Breach game by Regalis to the best of my ability.
 
