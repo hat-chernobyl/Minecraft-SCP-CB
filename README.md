@@ -1,5 +1,7 @@
 !--THIS IS A WORK IN PROGRESS--!
 
+!--I am a poor college student please forgive--!
+
 This Minecraft map is in pair with a mod and datapack.
 
 This was developed by reverse engineering the original SCP Containment Breach game by Regalis to the best of my ability.
