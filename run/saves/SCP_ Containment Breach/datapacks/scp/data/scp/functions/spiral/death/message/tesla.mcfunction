@@ -1,0 +1,1 @@
+tellraw @a "Subject D-9341 killed by the Tesla Gate at [REDACTED]."

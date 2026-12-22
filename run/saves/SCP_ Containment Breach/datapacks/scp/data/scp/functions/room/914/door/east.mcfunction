@@ -1,0 +1,2 @@
+execute if block ~1 ~1 ~-2 scp:kbutton[powered=true] run function scp:door/blast/keycard/levels/key2
+execute if block ~-1 ~1 ~3 scp:kbutton[powered=true] run function scp:door/blast/keycard/levels/key2

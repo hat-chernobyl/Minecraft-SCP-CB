@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/chw/brokenlocker/eastnorth ~-9 ~1 ~-9

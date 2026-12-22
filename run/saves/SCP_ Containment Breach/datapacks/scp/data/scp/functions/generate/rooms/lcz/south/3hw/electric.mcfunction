@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/3hw/electric/south ~-9 ~1 ~-9

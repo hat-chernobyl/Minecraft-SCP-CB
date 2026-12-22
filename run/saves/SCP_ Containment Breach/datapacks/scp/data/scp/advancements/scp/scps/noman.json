@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:achpd"
+    },
+    "title": "No Man's Land",
+    "description": "Escaped the Old Man's Pocket Dimension.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/scps/decayedmarch",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

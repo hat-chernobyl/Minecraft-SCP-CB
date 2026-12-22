@@ -1,0 +1,15 @@
+{
+  "values": [
+    "scp:bdoor_bl",
+    "scp:bdoor_bm",
+    "scp:bdoor_br",
+    "scp:bdoor_ml",
+    "scp:bdoor_mm",
+    "scp:bdoor_mr",
+    "scp:bdoor_tl",
+    "scp:bdoor_tm",
+    "scp:bdoor_tr",
+    "scp:bdoor_sr",
+    "scp:bdoor_sl"
+  ]
+}

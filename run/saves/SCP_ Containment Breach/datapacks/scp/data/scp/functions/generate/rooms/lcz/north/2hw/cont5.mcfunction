@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/2hw/cont5/north ~-9 ~1 ~-9

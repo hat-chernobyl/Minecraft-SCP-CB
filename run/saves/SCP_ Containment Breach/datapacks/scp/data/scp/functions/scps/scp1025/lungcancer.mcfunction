@@ -1,0 +1,2 @@
+tellraw @a "Lung cancer, also known as lung carcinoma, is a malignant tumor that begins in the lung. Lung cancer is caused by genetic damage to the DNA of cells in the airways, often caused by cigarette smoking or inhaling damaging chemicals."
+scoreboard players set @e[name=Bob] Sick 1

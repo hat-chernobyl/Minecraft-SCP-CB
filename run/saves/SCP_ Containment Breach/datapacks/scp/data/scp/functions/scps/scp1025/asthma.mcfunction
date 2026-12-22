@@ -1,0 +1,2 @@
+tellraw @a "Asthma is a chronic lung disease affecting people of all ages. It is caused by inflammation and muscle tightening around the airways, which makes it harder to breathe."
+scoreboard players set @e[name=Bob] Sick 1

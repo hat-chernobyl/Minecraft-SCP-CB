@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach096"
+    },
+    "title": "Don't Look At Me",
+    "description": "Encountered the Shy Guy.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

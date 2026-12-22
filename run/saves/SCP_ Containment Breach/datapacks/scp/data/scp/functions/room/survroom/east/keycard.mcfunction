@@ -1,0 +1,1 @@
+execute unless entity @p[tag=keycard] run function scp:door/keycard/room/north/3

@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/4hw/pizza ~-9 ~1 ~-9

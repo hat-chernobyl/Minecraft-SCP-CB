@@ -1,0 +1,2 @@
+tellraw @a "The common cold or the cold is a viral infectious disease of the upper respiratory tract that primarily affects the respiratory mucosa of the nose, throat, sinuses, and larynx. Signs and symptoms may appear in as little as two days after exposure to the virus."
+scoreboard players set @e[name=Bob] Sick 1

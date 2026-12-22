@@ -1,0 +1,2 @@
+execute unless entity @p[dx=6,dz=6,dy=8] run function scp:events/intro/breach/start/chamber173/balcony2
+execute if entity @p[dx=6,dz=6,dy=8] run function scp:events/intro/breach/start/chamber173/playerkill

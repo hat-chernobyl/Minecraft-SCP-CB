@@ -1,0 +1,3 @@
+tellraw @a "Chickenpox, also known as varicella, is a highly contagious, vaccine-preventable disease caused by the initial infection with varicella zoster virus, a member of the herpesvirus family. The disease results in a characteristic skin rash that forms small, itchy blisters, which eventually scab over."
+scoreboard players set @e[name=Bob] Chick 1
+scoreboard players set @e[name=Bob] ChickTime 0

@@ -1,0 +1,2 @@
+execute if entity @e[tag=room2testroom2,tag=north] run function scp:events/lighttestingchamber/north/detect
+execute if entity @e[tag=room2testroom2,tag=east] run function scp:events/lighttestingchamber/east/detect

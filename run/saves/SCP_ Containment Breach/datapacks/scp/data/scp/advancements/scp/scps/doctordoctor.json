@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach049"
+    },
+    "title": "Doctor, Doctor",
+    "description": "Found the cure.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "parent": "scp173:scp/scps/refinery",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

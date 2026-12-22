@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/3hw/pipes/west ~-9 ~1 ~-9

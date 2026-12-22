@@ -1,0 +1,26 @@
+#lkjanoj;zjl;rszgunojl;b
+summon minecraft:marker 54 3 -45 {Tags:["save_office", "saveslotmarker"]}
+summon minecraft:marker 80 3 -185 {Tags:["save_a1", "saveslotmarker"]}
+summon minecraft:marker 80 3 -137 {Tags:["save_b1", "saveslotmarker"]}
+summon minecraft:marker 80 3 -89 {Tags:["save_c1", "saveslotmarker"]}
+summon minecraft:marker 80 3 -41 {Tags:["save_d1", "saveslotmarker"]}
+summon minecraft:marker 80 3 7 {Tags:["save_e1", "saveslotmarker"]}
+summon minecraft:marker 80 3 55 {Tags:["save_f1", "saveslotmarker"]}
+summon minecraft:marker 80 3 103 {Tags:["save_g1", "saveslotmarker"]}
+summon minecraft:marker 80 3 151 {Tags:["save_h1", "saveslotmarker"]}
+summon minecraft:marker 128 3 -185 {Tags:["save_a2", "saveslotmarker"]}
+summon minecraft:marker 128 3 -137 {Tags:["save_b2", "saveslotmarker"]}
+summon minecraft:marker 128 3 -89 {Tags:["save_c2", "saveslotmarker"]}
+summon minecraft:marker 128 3 -41 {Tags:["save_d2", "saveslotmarker"]}
+summon minecraft:marker 128 3 7 {Tags:["save_e2", "saveslotmarker"]}
+summon minecraft:marker 128 3 55 {Tags:["save_f2", "saveslotmarker"]}
+summon minecraft:marker 128 3 103 {Tags:["save_g2", "saveslotmarker"]}
+summon minecraft:marker 128 3 151 {Tags:["save_h2", "saveslotmarker"]}
+summon minecraft:marker 176 3 -185 {Tags:["save_a3", "saveslotmarker"]}
+summon minecraft:marker 176 3 -137 {Tags:["save_b3", "saveslotmarker"]}
+summon minecraft:marker 176 3 -89 {Tags:["save_c3", "saveslotmarker"]}
+summon minecraft:marker 176 3 -41 {Tags:["save_d3", "saveslotmarker"]}
+summon minecraft:marker 176 3 7 {Tags:["save_e3", "saveslotmarker"]}
+summon minecraft:marker 176 3 55 {Tags:["save_f3", "saveslotmarker"]}
+summon minecraft:marker 176 3 103 {Tags:["save_g3", "saveslotmarker"]}
+summon minecraft:marker 176 3 151 {Tags:["save_h3", "saveslotmarker"]}

@@ -1,0 +1,1 @@
+tellraw @a "An active instance of SCP-049-2 was discovered in [REDACTED]. Terminated by Nine-Tailed Fox."

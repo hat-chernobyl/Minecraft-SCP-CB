@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/4hw/catwalk ~-9 ~1 ~-9

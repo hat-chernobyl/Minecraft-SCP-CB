@@ -1,0 +1,1 @@
+place template minecraft:spawner 8 -31 8

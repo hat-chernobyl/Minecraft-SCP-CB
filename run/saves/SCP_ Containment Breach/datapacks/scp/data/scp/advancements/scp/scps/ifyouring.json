@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach513"
+    },
+    "title": "If You Ring It, He Will Come",
+    "description": "Encountered an Old Cowbell.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

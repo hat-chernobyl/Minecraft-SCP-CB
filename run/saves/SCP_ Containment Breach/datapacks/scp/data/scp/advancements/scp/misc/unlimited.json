@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:achomni"
+    },
+    "title": "Unlimited Access",
+    "description": "Acquired an Omni-level Keycard.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/scps/refinery",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

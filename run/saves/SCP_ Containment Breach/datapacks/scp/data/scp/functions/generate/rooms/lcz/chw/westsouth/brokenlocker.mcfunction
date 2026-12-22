@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/chw/brokenlocker/westsouth ~-9 ~1 ~-9

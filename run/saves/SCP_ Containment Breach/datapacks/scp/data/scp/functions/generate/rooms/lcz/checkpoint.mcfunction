@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/checkpoint ~-9 ~1 ~-9

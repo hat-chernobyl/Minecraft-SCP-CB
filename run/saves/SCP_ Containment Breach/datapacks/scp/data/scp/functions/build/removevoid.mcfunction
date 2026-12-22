@@ -1,0 +1,1 @@
+fill -1 -60 -1 17 -29 17 air replace minecraft:structure_void

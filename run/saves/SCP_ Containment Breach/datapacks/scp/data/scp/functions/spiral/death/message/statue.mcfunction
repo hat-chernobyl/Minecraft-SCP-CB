@@ -1,0 +1,1 @@
+tellraw @a "Subject D-9341: Fatal cervical fracture. Assumed to be attacked by SCP-173."

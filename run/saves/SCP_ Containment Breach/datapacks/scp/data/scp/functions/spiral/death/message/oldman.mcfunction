@@ -1,0 +1,1 @@
+tellraw @a "Subject D-9341. Body partially decomposed by what is assumed to be SCP-106's 'corrosion' effect. Body disposed of via incineration."

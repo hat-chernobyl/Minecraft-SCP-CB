@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/2hw/lighttestingchamber/east ~-9 ~1 ~-9

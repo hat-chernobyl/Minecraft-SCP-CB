@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach055"
+    },
+    "title": "Anti-Meme",
+    "description": "Recontained SCP-055",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/scps/reasoning",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

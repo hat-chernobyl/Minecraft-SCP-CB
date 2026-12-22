@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/2hw/970/east ~-9 ~1 ~-14

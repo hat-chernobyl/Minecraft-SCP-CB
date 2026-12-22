@@ -1,0 +1,1 @@
+execute as @e[tag=keycardmarker,limit=1] at @s run playsound scp:general.locker master @a ~ ~ ~ 1 1 1

@@ -1,0 +1,2 @@
+execute positioned as @e[tag=970eastnorth] run execute if entity @p[dx=-15,dy=4,dz=-2] run function scp:room/970/east/north/return
+execute positioned as @e[tag=970eastsouth] run execute if entity @p[dx=-15,dy=4,dz=-2] run function scp:room/970/east/south/return

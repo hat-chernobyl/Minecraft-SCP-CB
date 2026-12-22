@@ -1,0 +1,17 @@
+{
+  "values": [
+    "#minecraft:buttons",
+    "#minecraft:fences",
+    "minecraft:lever",
+    "minecraft:air",
+    "minecraft:torch",
+    "minecraft:glass",
+    "minecraft:light",
+    "minecraft:glass_pane",
+    "scp:sbutton",
+    "scp:kbutton",
+    "scp:skdoor",
+    "scp:sdoor",
+    "scp:panelwarning"
+  ]
+}

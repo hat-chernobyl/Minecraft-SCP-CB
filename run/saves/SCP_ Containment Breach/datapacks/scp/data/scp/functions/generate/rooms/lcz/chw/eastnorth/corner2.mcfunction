@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/chw/corner2/eastnorth ~-9 ~1 ~-9

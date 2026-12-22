@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach1048"
+    },
+    "title": "The Architect",
+    "description": "Encountered the Builder Bear.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "parent": "scp173:scp/scps/doctordoctor",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

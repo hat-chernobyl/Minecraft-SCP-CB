@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/2hw/surv/north ~-9 ~1 ~-9

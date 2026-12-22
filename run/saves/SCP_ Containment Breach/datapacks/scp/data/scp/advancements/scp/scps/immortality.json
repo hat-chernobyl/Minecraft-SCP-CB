@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach500"
+    },
+    "title": "A Taste of Immortality",
+    "description": "Swallowed a sample of Panacea.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/root",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

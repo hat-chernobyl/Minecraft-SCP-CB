@@ -1,0 +1,1 @@
+place template scp:rooms/lcz/de/endroom/east ~-9 ~1 ~-9

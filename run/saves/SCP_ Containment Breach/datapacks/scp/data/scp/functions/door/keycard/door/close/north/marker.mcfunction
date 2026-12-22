@@ -1,0 +1,1 @@
+execute as @e[tag=keycardmarker] at @s run function scp:door/keycard/door/close/north/north

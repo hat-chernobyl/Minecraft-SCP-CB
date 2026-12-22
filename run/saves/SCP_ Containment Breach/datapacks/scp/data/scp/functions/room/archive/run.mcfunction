@@ -1,0 +1,2 @@
+execute positioned as @e[tag=archivekeycardnorth] run execute unless entity @p[tag=keycard] run function scp:door/keycard/room/north/2
+execute positioned as @e[tag=archivekeycardeast] run execute unless entity @p[tag=keycard] run function scp:door/keycard/room/east/2

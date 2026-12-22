@@ -1,0 +1,1 @@
+execute unless entity @e[tag=ran,tag=room2closets] run execute positioned ~-5 ~2 ~8 run execute if entity @p[dx=10,dy=-4,dz=-17] run function scp:events/storeroom/north/1

@@ -1,0 +1,2 @@
+execute unless entity @p[tag=keycard] run function scp:door/keycard/room/north/1
+execute if block ~ ~ ~ scp:skdoor[open=true] run execute unless block ~ ~2 ~ minecraft:oak_log run function scp:events/lighttestingchamber/east/vent

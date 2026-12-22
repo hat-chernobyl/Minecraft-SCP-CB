@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:ach148"
+    },
+    "title": "Dirty Metal",
+    "description": "Acquired the \"Telekill Alloy\".",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/scps/curtains",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

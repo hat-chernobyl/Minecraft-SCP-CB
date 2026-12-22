@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "item": "scp:achsnav"
+    },
+    "title": "Technical Accomplishments",
+    "description": "Acquired the S-NAV Navigator Ultimate.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false
+  },
+  "parent": "scp173:scp/scps/refinery",
+  "criteria": {
+    "requirement": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
