@@ -5,9 +5,9 @@ This Minecraft map is in pair with a mod and datapack.
 This was developed by reverse engineering the original SCP Containment Breach game by Regalis to the best of my ability.
 
 Currently, 
->Light Containment Zone is more or less complete. 
->Heavy containment is accessible but will not generate.
->The elevators to the storage section with SCP939 cannot be used
+> Light Containment Zone is more or less complete. 
+> Heavy containment is accessible but will not generate.
+> The elevators to the storage section with SCP939 cannot be used
 
 --INSTALLATION--
 
